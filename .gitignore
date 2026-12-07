@@ -1,0 +1,32 @@
+﻿# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Local data and media
+datasets/videos/
+datasets/annotations/
+bus.jpg
+
+# Model weights and generated models
+*.pt
+*.pth
+*.onnx
+models/
+
+# Logs and outputs
+logs/
+*.log
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
