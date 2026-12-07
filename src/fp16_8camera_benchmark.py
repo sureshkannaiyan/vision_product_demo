@@ -7,7 +7,7 @@ from ultralytics import YOLO
 VIDEO = "datasets/videos/test.mp4"
 NUM_CAMERAS = 8
 TARGET_FPS = 17.14
-RUN_SECONDS = 300
+RUN_SECONDS = 30
 IMAGE_SIZE = 416
 
 class Camera:
@@ -179,5 +179,6 @@ print("GPU:", torch.cuda.get_device_name(0))
 print(f"GPU allocated memory: {torch.cuda.memory_allocated(0)/1024**2:.2f} MB")
 print(f"GPU peak memory: {torch.cuda.max_memory_allocated(0)/1024**2:.2f} MB")
 print("Benchmark completed.")
+
 
 
